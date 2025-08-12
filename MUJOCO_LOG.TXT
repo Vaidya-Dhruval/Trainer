@@ -1,0 +1,15 @@
+Wed Jul 23 17:00:24 2025
+ERROR: could not initialize GLFW
+
+Thu Jul 24 14:30:57 2025
+ERROR: could not initialize GLFW
+
+Fri Jul 25 13:58:59 2025
+ERROR: could not initialize GLFW
+
+Thu Jul 31 13:45:44 2025
+ERROR: could not initialize GLFW
+
+Wed Aug  6 12:12:03 2025
+ERROR: could not initialize GLFW
+
